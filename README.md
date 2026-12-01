@@ -15,10 +15,6 @@ Wzi-Structural-Feature-Alignment/<br>
 ├── [reference_data](<reference_data>)/ - contains<br>
 ├── [outputs](<outputs>)/ - contains all plots and data outputs<br>
 
-### Links to Python scripts
-
-- [extract_KL.py](<Python Scripts/extract_KL.py>)
-
 ### 1. Retrieve reference Wzi loci from Kaptive 3.0 database
 
 A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the Kaptive 3.0 database.

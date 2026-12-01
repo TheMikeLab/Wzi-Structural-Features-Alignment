@@ -25,12 +25,12 @@ The reference file [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data
 
 #### Step 2. Retrieve reference Wzi loci from Kaptive 3.0 database
 
-A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates 
+A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_reference_mapping.csv]as output.
 
 #### Step 3. Alignment of Wzi amino acid sequences using MAFFT
 
 A Python script was used to prepare the retrieved Wzi amino acid sequences for alignment using MAFFT.
 
-#### Step 4. Analyzed and generate plots from the Wzi alignment data
+#### Step 4. Analyze and generate plots from the Wzi alignment data
 
 A Python script was used to prepare the retrieved Wzi amino acid sequences for alignment using MAFFT.

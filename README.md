@@ -29,7 +29,7 @@ A Python script, [extract_KL.py](<python_scripts/extract_KL.py>), was created to
 
 #### Step 3. Extract <i>wzi<i> nucleotide sequence from each reference KL
 
-A Python script, [extract_Wzi.py](<python_scripts/extract_Wzi.py>), was created to map out KL CDS from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_reference_mapping.csv](<outputs/KL_reference_mapping.csv>) as output with the following information: <i>Record_ID</i>, <i>KL_type</i>, <i>Genes</i>, <i>Length</i>, <i>Wzi_start</i>, <i>Wzi_endv, <i>Wzi-strand</i> and <i>Wzi_CDS</i>.
+A Python script, [extract_Wzi.py](<python_scripts/extract_Wzi.py>), was created to map out KL CDS from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_reference_mapping.csv](<outputs/KL_reference_mapping.csv>) as output with the following information: <i>Record_ID</i>, <i>KL_type</i>, <i>Genes</i>, <i>Length</i>, <i>Wzi_start</i>, <i>Wzi_endv</i>, <i>Wzi-strand</i> and <i>Wzi_CDS</i>.
 
 #### Step 3. Alignment of Wzi amino acid sequences using MAFFT
 

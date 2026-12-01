@@ -15,11 +15,18 @@ Wzi-Structural-Feature-Alignment/<br>
 ├── [reference_data](<reference_data>)/ - contains<br>
 ├── [outputs](<outputs>)/ - contains all plots and data outputs<br>
 
-### 1. Retrieve reference Wzi loci from Kaptive 3.0 database
+### Step 1. Download reference KL loci from Kaptive 3.0 github
 
-A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the Kaptive 3.0 database.
+A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the [Kaptive 3.0 database](https://github.com/klebgenomics/KpSC_surface_antigen_loci/blob/main/Klebsiella_pneumoniae_Species_Complex_K.gbk).
 
-### 2. Alignment of Wzi amino acid sequences using MAFFT
+### Step 2. Retrieve reference Wzi loci from Kaptive 3.0 database
+
+A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the [Kaptive 3.0 database]().
+
+### Step 3. Alignment of Wzi amino acid sequences using MAFFT
 
 A Python script was used to prepare the retrieved Wzi amino acid sequences for alignment using MAFFT.
 
+### Step 4. Analyzed and generate plots from the Wzi alignment data
+
+A Python script was used to prepare the retrieved Wzi amino acid sequences for alignment using MAFFT.

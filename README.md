@@ -5,15 +5,15 @@ The README document presents a brief summary of the steps used to retrieve, alig
 
 ### Repository Structure 
 Wzi-Structural-Feature-Alignment/<br>
-├── README.md/ - contains summary of code execution<br>
-├── R_scripts/ - contains all R scripts used in the analysis<br>
+├── [README.md](<README.md>)/ - contains summary of code execution<br>
+├── [R_scripts](<R_scripts>)/ - contains all R scripts used in the analysis<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [wzi_conservation_analysis.R](<R_scripts/wzi_conservation_analysis.R>)<br>
-├── python_scripts/ - contains all python scripts used in the analysis<br>
+├── [python_scripts](<python_scripts>)/ - contains all python scripts used in the analysis<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_KL.py](<python_scripts/extract_KL.py>)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_Wzi.py](<python_scripts/extract_Wzi.py>)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [align_wzi.py](<python_scripts/align_wzi.py>)<br>
-├── reference_data - contains<br>
-├── outputs - contains all plots and data outputs<br>
+├── [reference_data](<reference_data>)/ - contains<br>
+├── [outputs](<outputs>)/ - contains all plots and data outputs<br>
 
 ### Links to Python scripts
 

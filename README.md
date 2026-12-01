@@ -34,7 +34,7 @@ Wzi-Structural-Feature-Alignment/
 The following steps were followed to run the analysis.<br>
 #### Step 1. Download reference capsule biosynthesis loci (K loci/KL) from Kaptive 3.0 github
 
-The reference file [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) containg reference KL was accessed from [Kaptive 3.0 database](https://github.com/klebgenomics/KpSC_surface_antigen_loci/blob/main/Klebsiella_pneumoniae_Species_Complex_K.gbk) (last accessed: 11/09/2026) and downloaded.
+The reference file [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) containg reference KL was accessed from [Kaptive 3.0 database](https://github.com/klebgenomics/KpSC_surface_antigen_loci/blob/main/Klebsiella_pneumoniae_Species_Complex_K.gbk) (*last accessed: 11/09/2026*) and downloaded.
 
 #### [Optional] Step 2. Map out CDS of each K loci from the reference file
 
@@ -42,7 +42,7 @@ A Python script, [extract_KL.py](<python_scripts/extract_KL.py>), was created to
 
 #### Step 3. Extract *wzi* nucleotide sequence from each reference KL
 
-A Python script, [extract_Wzi.py](<python_scripts/extract_Wzi.py>), was created to map out KL CDS from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_Wzi_mapping.csv](<outputs/KL_Wzi_mapping.csv>) as output with the following information: *Record_ID*, *KL_type*, *Genes*, *Length*, *Wzi_start*, *Wzi_endv*, *Wzi-strand* and *Wzi_CDS*. The script searches for CDS features with name "wzi" in case-insensitive manner and extracts the associated nucleotide sequence. A total of 176 *wzi* sequences were retrieved out of the 185 record entry.
+A Python script, [extract_Wzi.py](<python_scripts/extract_Wzi.py>), was created to map out KL CDS from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_Wzi_mapping.csv](<outputs/KL_Wzi_mapping.csv>) and [Wzi_reference_sequences.fasta](<outputs/Wzi_reference_sequences.fasta>). The csv file contains following information: *Record_ID*, *KL_type*, *Genes*, *Length*, *Wzi_start*, *Wzi_endv*, *Wzi-strand* and *Wzi_CDS*. The script searches for CDS features with name "wzi" in a case-insensitive manner and extracts the associated *wzi* nucleotide sequence. A total of 176 *wzi* sequences were retrieved out of the 185 record entry. A new *.csv* file [wzi_loci.csv](<outputs/KL_Wzi_mapping.csv>) with the information from [KL_Wzi_mapping.csv](<outputs/KL_Wzi_mapping.csv>) and filtered to exclude any empty record. 
 
 #### Step 3. Alignment of Wzi amino acid sequences using MAFFT
 

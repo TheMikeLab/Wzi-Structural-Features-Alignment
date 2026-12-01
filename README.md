@@ -3,19 +3,32 @@
 ### Overview
 The README document presents a brief summary of the steps used to retrieve, align and generate *wzi* comparative genomics data.
 
-### Repository Structure 
-Wzi-Structural-Feature-Alignment/<br>
-├── [README.md](<README.md>)/ - contains summary of code execution<br>
-├── [R_scripts](<R_scripts>)/ - contains all R scripts used in the analysis<br>
-│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [wzi_conservation_analysis.R](<R_scripts/wzi_conservation_analysis.R>)<br>
-├── [python_scripts](<python_scripts>)/ - contains all python scripts used in the analysis<br>
-│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_KL.py](<python_scripts/extract_KL.py>)<br>
-│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_Wzi.py](<python_scripts/extract_Wzi.py>)<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [align_wzi.py](<python_scripts/align_wzi.py>)<br>
-├── [reference_data](<reference_data>)/ - contains all data used as input<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>)<br>
-├── [outputs](<outputs>)/ - contains all plots and data outputs<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [KL_reference_mapping.csv](<outputs/KL_reference_mapping.csv>)<br>
+### Repository Structure
+
+```text
+Wzi-Structural-Feature-Alignment/
+├── README.md
+├── R_scripts/
+│   └── wzi_conservation_analysis.R
+├── python_scripts/
+│   ├── extract_KL.py
+│   ├── extract_Wzi.py
+│   └── align_wzi.py
+├── reference_data/
+│   └── Klebsiella_pneumoniae_Species_Complex_K.gbk
+└── outputs/
+    └── KL_reference_mapping.csv
+```
+
+### File descriptions
+
+- [README.md](README.md) – Summary of code execution
+- [wzi_conservation_analysis.R](R_scripts/wzi_conservation_analysis.R) – R scripts used for conservation analysis
+- [extract_KL.py](python_scripts/extract_KL.py) – Extract KL-related information
+- [extract_Wzi.py](python_scripts/extract_Wzi.py) – Extract Wzi-related information
+- [align_wzi.py](python_scripts/align_wzi.py) – Align Wzi sequences
+- [Klebsiella_pneumoniae_Species_Complex_K.gbk](reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk) – Reference genome data
+- [KL_reference_mapping.csv](outputs/KL_reference_mapping.csv) – KL reference mapping output
 
 ### Analysis Execution Procedure
 The following steps were followed to run the analysis.<br>

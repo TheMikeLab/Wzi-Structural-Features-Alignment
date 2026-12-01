@@ -9,15 +9,17 @@ Wzi-Structural-Feature-Alignment/<br>
 ├── [R_scripts](<R_scripts>)/ - contains all R scripts used in the analysis<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [wzi_conservation_analysis.R](<R_scripts/wzi_conservation_analysis.R>)<br>
 ├── [python_scripts](<python_scripts>)/ - contains all python scripts used in the analysis<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_KL.py](<python_scripts/extract_KL.py>)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_Wzi.py](<python_scripts/extract_Wzi.py>)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [align_wzi.py](<python_scripts/align_wzi.py>)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_KL.py](<python_scripts/extract_KL.py>)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_Wzi.py](<python_scripts/extract_Wzi.py>)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [align_wzi.py](<python_scripts/align_wzi.py>)<br>
 ├── [reference_data](<reference_data>)/ - contains<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>)<br>
+
 ├── [outputs](<outputs>)/ - contains all plots and data outputs<br>
 
 ### Step 1. Download reference KL loci from Kaptive 3.0 github
 
-A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the [Kaptive 3.0 database](https://github.com/klebgenomics/KpSC_surface_antigen_loci/blob/main/Klebsiella_pneumoniae_Species_Complex_K.gbk) (accessed: 11/09/2026).
+A resource file Reference KL loci was accessed from [Kaptive 3.0 database](https://github.com/klebgenomics/KpSC_surface_antigen_loci/blob/main/Klebsiella_pneumoniae_Species_Complex_K.gbk) (accessed: 11/09/2026) and downloaded.
 
 ### Step 2. Retrieve reference Wzi loci from Kaptive 3.0 database
 

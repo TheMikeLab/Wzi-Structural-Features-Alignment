@@ -4,12 +4,16 @@
 The README document presents a brief summary of the steps used to retrieve, align and generate *wzi* comparative genomics data.
 
 ### Repository Structure 
-- [/R_scripts](<R_scripts/>)
-- -/[extract_KL.py](<python_scripts/extract_KL.py>)
-- -/[extract_Wzi.py](<python_scripts/extract_Wzi.py>)
-- -/[align_wzi.py](<python_scripts/align_wzi.py>)  
-- -/[/python_scripts](<python_scripts/>)
-- [/reference_data](<reference_data/>)
+Wzi-Structural-Feature-Alignment/<br>
+├── README.md/ - contains summary of code execution<br>
+├── R_scripts/ - contains all R scripts used in the analysis<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [wzi_conservation_analysis.R](<R_scripts/wzi_conservation_analysis.R>)<br>
+├── python_scripts/ - contains all python scripts used in the analysis<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_KL.py](<python_scripts/extract_KL.py>)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [extract_Wzi.py](<python_scripts/extract_Wzi.py>)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [align_wzi.py](<python_scripts/align_wzi.py>)<br>
+├── reference_data - contains<br>
+├── outputs - contains all plots and data outputs<br>
 
 ### Links to Python scripts
 

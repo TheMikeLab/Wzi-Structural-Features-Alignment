@@ -4,7 +4,12 @@
 The README document presents a brief summary of the steps used to retrieve, align and generate *wzi* comparative genomics data.
 
 ### Repository Structure 
-- [/sources]
+- [/R_scripts](<R_scripts/>)
+- [extract_KL.py](<python_scripts/extract_KL.py>)
+- [extract_Wzi.py](<python_scripts/extract_Wzi.py>)
+- [align_wzi.py](<python_scripts/align_wzi.py>)  
+- [/python_scripts](<python_scripts/>)
+- [/reference_data](<reference_data/>)
 
 ### Links to Python scripts
 

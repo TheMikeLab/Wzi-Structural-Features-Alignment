@@ -17,7 +17,7 @@ Wzi-Structural-Feature-Alignment/<br>
 
 ### Step 1. Download reference KL loci from Kaptive 3.0 github
 
-A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the [Kaptive 3.0 database](https://github.com/klebgenomics/KpSC_surface_antigen_loci/blob/main/Klebsiella_pneumoniae_Species_Complex_K.gbk).
+A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the [Kaptive 3.0 database](https://github.com/klebgenomics/KpSC_surface_antigen_loci/blob/main/Klebsiella_pneumoniae_Species_Complex_K.gbk) (accessed: 11/09/2026).
 
 ### Step 2. Retrieve reference Wzi loci from Kaptive 3.0 database
 

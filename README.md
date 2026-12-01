@@ -1,1 +1,1 @@
-# Wzi-Structural-Feature-Alignment
+# Wzi Structural Feature Alignment

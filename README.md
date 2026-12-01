@@ -14,8 +14,8 @@ Wzi-Structural-Feature-Alignment/<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [align_wzi.py](<python_scripts/align_wzi.py>)<br>
 ├── [reference_data](<reference_data>)/ - contains<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>)<br>
-
 ├── [outputs](<outputs>)/ - contains all plots and data outputs<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [KL_reference_mapping.csv](<outputs/KL_reference_mapping.csv>)<br>
 
 ### Analysis Execution Procedure
 The following steps were followed to run the analysis.<br>
@@ -25,7 +25,7 @@ The reference file [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data
 
 #### Step 2. Retrieve reference Wzi loci from Kaptive 3.0 database
 
-A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_reference_mapping.csv]as output.
+A Python script, `extract_KL.py`, was created to retrieve a list of Wzi loci from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_reference_mapping.csv](<outputs/KL_reference_mapping.csv>)as output.
 
 #### Step 3. Alignment of Wzi amino acid sequences using MAFFT
 

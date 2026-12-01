@@ -25,11 +25,11 @@ The reference file [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data
 
 #### [Optional] Step 2. Map out CDS of each K loci from the reference file
 
-A Python script, [extract_KL.py](<python_scripts/extract_KL.py>), was created to map out CDS within each reference KL from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_Wzi_mapping.csv](<outputs/KL_Wzi_mapping.csv>) as output with the following information: *>record_id*, *KL_type*, *Genes* and *Length*.
+A Python script, [extract_KL.py](<python_scripts/extract_KL.py>), was created to map out CDS within each reference KL from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_reference_mapping.csv](<outputs/KL_reference_mapping.csv>) as output with the following information: *>record_id*, *KL_type*, *Genes* and *Length*.
 
 #### Step 3. Extract *wzi* nucleotide sequence from each reference KL
 
-A Python script, [extract_Wzi.py](<python_scripts/extract_Wzi.py>), was created to map out KL CDS from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_reference_mapping.csv](<outputs/KL_reference_mapping.csv>) as output with the following information: *Record_ID*, *KL_type*, *Genes*, *Length*, *Wzi_start*, *Wzi_endv*, *Wzi-strand* and *Wzi_CDS*.
+A Python script, [extract_Wzi.py](<python_scripts/extract_Wzi.py>), was created to map out KL CDS from the downloaded reference file. The script uses [Klebsiella_pneumoniae_Species_Complex_K.gbk](<reference_data/Klebsiella_pneumoniae_Species_Complex_K.gbk>) as input data and generates [KL_Wzi_mapping.csv](<outputs/KL_Wzi_mapping.csv>) as output with the following information: *Record_ID*, *KL_type*, *Genes*, *Length*, *Wzi_start*, *Wzi_endv*, *Wzi-strand* and *Wzi_CDS*.
 
 #### Step 3. Alignment of Wzi amino acid sequences using MAFFT
 

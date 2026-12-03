@@ -1,4 +1,4 @@
-# *Klebsiella pneumoniae* Wzi Structural Feature Alignment
+# *Klebsiella pneumoniae* Wzi Structural Features Alignment
 
 ### Overview
 The README document presents a brief summary of the steps used to retrieve, align and generate *wzi* comparative genomics data.

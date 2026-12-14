@@ -50,4 +50,4 @@ The python script, [align_wzi.py](<python_scripts/align_wzi.py>), was created to
 
 #### Step 5. Analyze and generate plots from the Wzi alignment data
 
-The R script [wzi_conservation_analysis.R](<R_scripts/wzi_conservation_analysis.R>) was used to analyze the aligned output the previous step.
+The R script [wzi_conservation_analysis.R](<R_scripts/wzi_conservation_analysis.R>) was used to analyze the aligned output from the previous step.

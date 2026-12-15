@@ -46,7 +46,7 @@ The python script, [extract_Wzi.py](<python_scripts/extract_Wzi.py>), was create
 
 #### Step 4. Alignment of Wzi amino acid sequences using MAFFT
 
-The python script, [align_wzi.py](<python_scripts/align_wzi.py>), was created to translate the retrieved *wzi* nucleotide sequence to its respective amino acid sequence and align using MAFFT. The script uses [wzi_loci.gbk](<outputs/wzi_loci.csv>) as input data. The output is generation of [wzi_proteins_unaligned.csv](<outputs/wzi_proteins_unaligned.faa>) and [wzi_aligned.csv](<outputs/wzi_aligned.faa>). The latter file contains alignment of Wzi amino acid sequences and used as input data in the final analysis. This script searches for CDS features with name "wzi" in a case-insensitive manner and extracts the associated *wzi* nucleotide sequence. All 176 Wzi amino acid sequences were properly aligned. A new *.csv* file [wzi_loci.csv](<outputs/wzi_loci.csv>) with the information from [KL_Wzi_mapping.csv](<outputs/KL_Wzi_mapping.csv>) and filtered to exclude any empty record. 
+The python script, [align_wzi.py](<python_scripts/align_wzi.py>), was created to translate the retrieved *wzi* nucleotide sequence to its respective amino acid sequence and align using MAFFT. The script uses [wzi_loci.gbk](<outputs/wzi_loci.csv>) as input data. The output is generation of [wzi_proteins_unaligned.faa](<outputs/wzi_proteins_unaligned.faa>) and [wzi_aligned.faa](<outputs/wzi_aligned.faa>). The latter file contains alignment of Wzi amino acid sequences and used as input data in the final analysis.  
 
 #### Step 5. Analyze and generate plots from the Wzi alignment data
 
